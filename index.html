@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>澳門雷諾曼｜梁榮恩原創設計典藏</title>
+  <meta name="description" content="《澳門雷諾曼》三十八張中葡雙主角豪華版原創牌卡典藏站。澳門街巷記憶、四花色葡磚視覺系統、解牌手記，以及梁榮恩平面設計與合作詢價。" />
+  <meta name="theme-color" content="#FAF5EB" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 頂部葡式青花瓷磚細條 -->
+  <div class="azulejo-topbar" aria-hidden="true"></div>
+
+  <!-- 導覽列 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-tile" aria-hidden="true">澳</span>
+        <span class="brand-text">
+          <strong class="brand-title" data-t>澳門雷諾曼</strong>
+          <small class="brand-sub">MACAU LENORMAND · <span data-t>梁榮恩</span></small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主導覽">
+        <a href="#daily" data-t>每日一牌</a>
+        <a href="#gallery" data-t>38張圖鑑</a>
+        <a href="#guide" data-t>讀牌指南</a>
+        <a href="#services" data-t>設計服務</a>
+        <a href="#contact" class="nav-cta" data-t>聯繫詢價</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="切換繁體或簡體中文">
+          <span class="lang-opt" data-lang="tc">繁</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="sc">简</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手機版折疊選單 -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#daily" data-t>每日一牌</a>
+      <a href="#gallery" data-t>38張圖鑑</a>
+      <a href="#guide" data-t>讀牌指南</a>
+      <a href="#services" data-t>設計服務</a>
+      <a href="#contact" data-t>聯繫詢價</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 主視覺區 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- 澳門街道名牌徽章 -->
+          <div class="macau-plaque">
+            <span class="plaque-corner tl"></span>
+            <span class="plaque-corner tr"></span>
+            <span class="plaque-corner bl"></span>
+            <span class="plaque-corner br"></span>
+            <span class="plaque-zh" data-t>澳門原創牌卡與平面設計</span>
+            <span class="plaque-pt">MACAU · ORIGINAL DECK &amp; GRAPHIC DESIGN</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle" data-t>《澳門雷諾曼》</h1>
+          <p class="hero-subtitle" id="heroSubtitle" data-t>MACAU LENORMAND · 三十八張中葡雙主角豪華版</p>
+          <p class="hero-lead" id="heroLead" data-t></p>
+
+          <div class="hero-specs">
+            <span class="spec-pill suit-hearts" data-t>♥ 澳門磚紅</span>
+            <span class="spec-pill suit-diamonds" data-t>♦ 玫瑰堂鵝黃</span>
+            <span class="spec-pill suit-clubs" data-t>♣ 葡韻薄荷綠</span>
+            <span class="spec-pill suit-spades" data-t>♠ 青花鈷藍</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#gallery" class="btn btn-primary" data-t>探索 38 張牌圖鑑</a>
+            <a href="#daily" class="btn btn-secondary" data-t>抽一張今日指引</a>
+            <a href="#contact" class="btn btn-ghost" data-t>設計合作詢價 →</a>
+          </div>
+
+          <p class="hero-meta" id="heroMeta" data-t></p>
+        </div>
+
+        <div class="hero-visual" aria-label="澳門雷諾曼牌盒與牌卡展示">
+          <div class="hero-stage">
+            <img src="assets/images/thumbs/01.webp" alt="01 驛者" class="fan-card fan-left" width="340" height="531" />
+            <img src="assets/images/box-cover.webp" alt="澳門雷諾曼牌盒封面" class="box-cover" width="840" height="1260" />
+            <img src="assets/images/thumbs/31.webp" alt="31 太陽" class="fan-card fan-right" width="340" height="531" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 葡式碎石路波浪分隔線 -->
+    <div class="calcada-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 28" preserveAspectRatio="none">
+        <path d="M0,14 Q30,2 60,14 T120,14 T180,14 T240,14 T300,14 T360,14 T420,14 T480,14 T540,14 T600,14 T660,14 T720,14 T780,14 T840,14 T900,14 T960,14 T1020,14 T1080,14 T1140,14 T1200,14" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </svg>
+    </div>
+
+    <!-- 每日一牌互動抽卡區 -->
+    <section class="section daily-section" id="daily">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">DAILY GUIDANCE</p>
+          <h2 class="section-title" data-t>每日一牌・線上開牌體驗</h2>
+          <p class="section-desc" data-t>靜下心默念今日想問的事，輕點下方青花葡磚牌背，從三十八張澳門街巷記憶裡抽出一張指引。</p>
+        </div>
+
+        <div class="daily-board">
+          <div class="daily-card-wrap">
+            <button type="button" class="flip-card" id="dailyFlipCard" aria-label="點擊翻開每日一牌">
+              <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-back">
+                  <img src="assets/images/cards/00.webp" alt="澳門雷諾曼牌背" width="360" height="562" />
+                  <span class="flip-hint" data-t>點擊翻牌</span>
+                </div>
+                <div class="flip-card-face flip-card-front">
+                  <img id="dailyCardImg" src="assets/images/cards/01.webp" alt="抽出的牌面" width="360" height="562" />
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="daily-result" id="dailyResult">
+            <div class="daily-placeholder" id="dailyPlaceholder">
+              <h3 data-t>尚未開牌</h3>
+              <p data-t>單張每日指引是練習雷諾曼最快的方法：早上抽一張定調今日焦點與留神處，晚上回頭印證，你會驚訝小城畫面與日常的呼應。</p>
+              <button type="button" class="btn btn-primary" id="drawBtn" data-t>洗牌抽一張</button>
+            </div>
+
+            <div class="daily-detail" id="dailyDetail" hidden>
+              <div class="detail-top">
+                <span class="suit-badge" id="dailySuitBadge"></span>
+                <span class="card-inset" id="dailyInset"></span>
+              </div>
+              <h3 class="daily-card-title" id="dailyCardTitle"></h3>
+              <div class="keyword-list" id="dailyKeywords"></div>
+              <div class="note-block">
+                <h4 data-t>解牌筆記</h4>
+                <p id="dailyReading"></p>
+              </div>
+              <div class="note-block macau-note">
+                <h4 data-t>畫裡的澳門</h4>
+                <p id="dailyMacau"></p>
+              </div>
+              <div class="daily-actions">
+                <button type="button" class="btn btn-primary" id="redrawBtn" data-t>重新抽一張</button>
+                <button type="button" class="btn btn-secondary" id="dailyOpenModalBtn" data-t>查看高清大圖</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 38 張全圖鑑區 -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">COMPLETE 38-CARD ARCHIVE</p>
+          <h2 class="section-title" data-t>三十八張完整圖鑑</h2>
+          <p class="section-desc" data-t>點擊任一張牌可放大細看畫作細節、完整解牌筆記與畫裡的澳門故事；支援按四花色篩選與關鍵詞搜尋。</p>
+        </div>
+
+        <div class="gallery-controls">
+          <div class="filter-pills" role="tablist" aria-label="按四花色篩選牌張">
+            <button type="button" class="filter-btn active" data-suit="all" data-t>全部 (38)</button>
+            <button type="button" class="filter-btn suit-hearts" data-suit="hearts" data-t>♥ 澳門磚紅 (10)</button>
+            <button type="button" class="filter-btn suit-diamonds" data-suit="diamonds" data-t>♦ 玫瑰堂鵝黃 (9)</button>
+            <button type="button" class="filter-btn suit-clubs" data-suit="clubs" data-t>♣ 葡韻薄荷綠 (9)</button>
+            <button type="button" class="filter-btn suit-spades" data-suit="spades" data-t>♠ 青花鈷藍 (10)</button>
+          </div>
+
+          <div class="search-box">
+            <input
+              type="search"
+              id="cardSearch"
+              placeholder="搜尋牌名、關鍵詞或地標（如：大三巴、BoBo、龍華）"
+              aria-label="搜尋牌張"
+            />
+          </div>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden data-t>找不到符合條件的牌張，換個關鍵詞試試看吧。</p>
+      </div>
+    </section>
+
+    <!-- 讀牌指南與四花色速讀 -->
+    <section class="section guide-section" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">SYSTEM &amp; SPREADS</p>
+          <h2 class="section-title" data-t>四花色葡磚速讀與起手牌陣</h2>
+          <p class="section-desc" data-t>承襲傳統 Blue Owl 藍貓頭鷹朝向標準，結合四種澳門建築代表色系，讓桌面一眼辨識牌陣冷暖與節奏。</p>
+        </div>
+
+        <div class="suits-grid" id="suitsGrid"></div>
+
+        <div class="guide-box">
+          <div class="guide-alert">
+            <strong data-t>Blue Owl 朝向速記與 38→36 防呆：</strong>
+            <span data-t>01 驛者朝左、06 烏雲左濃右淡、07 蛇朝右、10 鐮刀刃口朝右、14 狐狸／15 熊／17 候鳥朝左、26 書本脊在左、28／28B 紳士朝右與 29／29B 女士朝左對望。開 36 張大牌陣前，請先將未使用的兩張 28B／29B 抽出收妥，免得 38 張排不進 36 宮。</span>
+          </div>
+
+          <ol class="spreads-list">
+            <li>
+              <strong data-t>單張每日指引：</strong>
+              <span data-t>早上洗牌抽一張，定調今日焦點與留神處，晚上回頭印證，是練牌最快的方法。</span>
+            </li>
+            <li>
+              <strong data-t>三張線性短句：</strong>
+              <span data-t>由左至右排開，像讀句子般串出情境（例：01 驛者＋27 信件＋09 花束＝喜訊通知快到了）。</span>
+            </li>
+            <li>
+              <strong data-t>九宮格（3 × 3）：</strong>
+              <span data-t>正中第五張為核心，橫排看時間推進、直排看當下支撐、四角框出全局輪廓。</span>
+            </li>
+            <li>
+              <strong data-t>大牌陣（Grand Tableau，8×4＋4 或 9×4）：</strong>
+              <span data-t>先找主角牌（28／29）坐落宮位，左看過往、右看未來、上為心念、下為掌控，再以鄰牌與騎士步細讀全盤。</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作者手記與設計服務 -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="author-card">
+          <div class="author-visual">
+            <img src="assets/images/thumbs/00.webp" alt="澳門雷諾曼青花瓷磚牌背" loading="lazy" width="340" height="531" />
+          </div>
+          <div class="author-copy">
+            <p class="section-eyebrow">ABOUT THE CREATOR</p>
+            <h2 class="section-title" data-t>寫在開牌之前 · 作者梁榮恩</h2>
+            <div id="authorStory"></div>
+            <p class="author-sig" data-t>—— 梁榮恩 · 澳門</p>
+          </div>
+        </div>
+
+        <div class="section-head services-head">
+          <p class="section-eyebrow">SERVICES &amp; PROCESS</p>
+          <h2 class="section-title" data-t>平面設計與原創合作服務</h2>
+          <p class="section-desc" data-t>如果你喜歡這套作品的敘事質感與印刷細節，歡迎洽談平面設計、原創牌卡開發、聯名合作或一對一諮詢。</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+
+        <div class="process-wrap">
+          <h3 class="process-heading" data-t>合作流程</h3>
+          <div class="process-grid" id="processGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯繫與詢價區（專為微信與港澳訪客優化） -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <p class="section-eyebrow">INQUIRY &amp; CONTACT</p>
+          <h2 class="section-title" data-t>聯繫梁榮恩・專案詢價</h2>
+          <p class="contact-note" id="inquiryNote" data-t></p>
+
+          <div class="contact-cards">
+            <div class="contact-box primary-contact">
+              <span class="contact-label" data-t>微信 WeChat（大陸／港澳）</span>
+              <strong class="contact-value" id="wechatIdText"></strong>
+              <div class="contact-btns">
+                <button type="button" class="btn btn-primary" id="copyWechatBtn" data-t>一鍵複製微信號</button>
+              </div>
+            </div>
+
+            <div class="contact-box line-contact">
+              <span class="contact-label" data-t>LINE（台灣／海外）</span>
+              <strong class="contact-value" id="lineIdText"></strong>
+              <div class="contact-btns">
+                <button type="button" class="btn btn-primary" id="copyLineBtn" data-t>複製 LINE ID</button>
+                <a href="#" class="btn btn-secondary" id="lineAddLink" target="_blank" rel="noopener noreferrer" data-t>加入好友 →</a>
+              </div>
+            </div>
+
+            <div class="contact-box">
+              <span class="contact-label" data-t>電子郵件 Email</span>
+              <strong class="contact-value" id="emailText"></strong>
+              <div class="contact-btns">
+                <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-t>複製信箱</button>
+                <a href="#" class="btn btn-ghost" id="mailtoLink" data-t>直接寄信 →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="socials-row" id="socialsRow"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-disclaimer" id="footerDisclaimer" data-t></p>
+      <p class="footer-copy" data-t>© 2026 梁榮恩 · 《澳門雷諾曼》原創設計典藏站</p>
+    </div>
+  </footer>
+
+  <!-- 牌張高清燈箱 Modal -->
+  <div class="modal-overlay" id="cardModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalCardTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeCardModal" aria-label="關閉視窗">×</button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modalCardImg" src="" alt="" width="720" height="1124" />
+        </div>
+        <div class="modal-info">
+          <div class="detail-top">
+            <span class="suit-badge" id="modalSuitBadge"></span>
+            <span class="card-inset" id="modalCardInset"></span>
+          </div>
+          <h3 class="modal-title" id="modalCardTitle"></h3>
+          <p class="modal-en" id="modalCardEn"></p>
+          <div class="keyword-list" id="modalKeywords"></div>
+
+          <div class="note-block">
+            <h4 data-t>解牌筆記</h4>
+            <p id="modalReading"></p>
+          </div>
+          <div class="note-block macau-note">
+            <h4 data-t>畫裡的澳門</h4>
+            <p id="modalMacau"></p>
+          </div>
+
+          <div class="modal-nav">
+            <button type="button" class="btn btn-secondary" id="prevCardBtn" data-t>← 上一張</button>
+            <span class="modal-counter" id="modalCounter"></span>
+            <button type="button" class="btn btn-secondary" id="nextCardBtn" data-t>下一張 →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 複製成功提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="data/cards.js"></script>
+  <script src="data/t2s.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
